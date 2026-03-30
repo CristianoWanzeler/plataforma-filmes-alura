@@ -1,0 +1,152 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    text-align: center;
+
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #fff;        
+}
+
+#theme-toggle {
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#theme-toggle:hover {
+    background-color: #f40612;
+    transform: scale(1.1);
+}
+
+#theme-toggle:active {
+    transform: scale(0.95);
+}
+
+.profiles {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.profile {
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+}
+
+.profile:hover {
+    transform: scale(1.05);
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.profile:hover img {
+    border-color: #e50914;
+}
+
+.profile p {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+/* Modo claro */
+.light-mode {
+    background-color: #fff;
+    color: #000;
+}
+
+.light-mode h1 {
+    color: #000;
+}
+
+.light-mode .profile p {
+    color: #000;
+}
+
+.light-mode #theme-toggle {
+    background-color: #333;
+    color: #fff;
+}
+
+.light-mode #theme-toggle:hover {
+    background-color: #555;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+    }
+
+    .profile img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .profiles {
+        gap: 20px;
+    }
+
+    .profile p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .profile img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profiles {
+        gap: 15px;
+    }
+
+    .profile p {
+        font-size: 0.9rem;
+        margin-top: 10px;
+    }
+}
